@@ -1,0 +1,29 @@
+# Node dependencies
+node_modules/
+
+# Playwright test reports
+playwright-report/
+
+# Test execution results (includes evidence, screenshots, videos, and logs)
+test-results/
+
+# Playwright cache
+.playwright/
+playwright/.cache/
+
+# Environment variables (if any)
+.env
+.env.local
+.env.*.local
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
